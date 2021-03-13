@@ -51,6 +51,7 @@
 <br>
 
 # Lend
+# Lend_Log
 
 - type
    - 1: 노트북 대여
