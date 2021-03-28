@@ -1,5 +1,8 @@
 # Member
 
+- lend_state
+   - 0: 예약 또는 대여를 하고 있지 않음
+   - 1: 예약중 또는 대여중
 - access
    - 0: 계정 인증 필요
    - 1: 계정 인증 완료
@@ -50,7 +53,7 @@
 
 <br>
 
-# Lend, Lend_Log
+# Lend, Device_Log
 
 - type
    - 1: 노트북 대여
